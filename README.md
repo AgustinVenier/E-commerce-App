@@ -1,2 +1,26 @@
 # Ecommerce-App
-Ecommerce con arquitectura orientada a servicios (microservicios): autenticación, catálogo, carrito, etc. Cada servicio tiene su propia base de datos y todo corre con Docker Compose. Backend en Node.js, frontend en React. Proyecto de aprendizaje en desarrollo.
+
+Proyecto de aprendizaje para una tienda online con frontend React y servicios backend en Node.js.
+
+## Estructura inicial
+
+```text
+frontend/             Aplicación web React + TypeScript + Vite
+services/auth/        Servicio de cuentas opcionales
+services/cart/        Servicio de carrito para usuarios y visitantes
+services/catalog/     Servicio de catálogo e importación inicial de productos
+services/orders/      Servicio de creación y confirmación de pedidos
+infra/docker/         Archivos de infraestructura local con Docker
+docs/architecture/    Diagramas y decisiones de arquitectura
+```
+
+La estructura es un esqueleto; todavía no contiene código de aplicación ni configuración de ejecución.
+
+## MVP planificado
+
+- Catálogo, carrito para visitantes y clientes, y creación de pedidos sin pago.
+- Las cuentas son opcionales; comprar no requiere iniciar sesión.
+- Los pagos y el panel administrativo quedan para una etapa posterior.
+- Motores planeados: MongoDB para catálogo, Redis para carrito y SQL Server para autenticación y pedidos, con bases separadas por servicio.
+
+Consulta [docs/architecture/c4.md](docs/architecture/c4.md) para el alcance y el diagrama C4 en borrador.
