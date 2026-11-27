@@ -54,3 +54,8 @@ The Git history currently contains only the initial commit, so no commit-message
 ## Security & Configuration
 
 Keep credentials and local environment files out of version control. `.env` files are ignored; provide safe configuration examples through `.env.example` without real secrets. Do not commit database dumps, generated build output, or `node_modules`.
+
+## Collaboration Preferences
+
+- Communicate in English throughout this project unless the user asks otherwise.
+- At the end of each response, include a brief, natural-sounding correction of the user's latest prompt. Keep the correction separate from the main answer and focused on wording, not the user's ideas.
