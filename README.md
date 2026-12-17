@@ -16,6 +16,8 @@ docs/architecture/    Diagramas y decisiones de arquitectura
 
 La estructura es un esqueleto; todavía no contiene código de aplicación ni configuración de ejecución.
 
+El catálogo inicial de ejemplo está en `services/catalog/data/products.json`: cuatro productos ficticios seleccionados del conjunto CC0 de Aptdot. Sus imágenes ilustrativas CC0 están en `services/catalog/data/images/`; el archivo conserva la atribución y los enlaces de origen de Wikimedia Commons.
+
 ## MVP planificado
 
 - Catálogo, carrito para visitantes y clientes, y creación de pedidos sin pago.

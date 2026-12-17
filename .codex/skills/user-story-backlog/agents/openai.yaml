@@ -1,0 +1,4 @@
+interface:
+  display_name: "User Story Backlog"
+  short_description: "Collaboratively shape a module-based backlog"
+  default_prompt: "Help me define user stories for this project, one module at a time."

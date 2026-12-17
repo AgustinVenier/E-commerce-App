@@ -1,0 +1,87 @@
+{
+  "source": {
+    "name": "Aptdot Synthetic E-Commerce Product Catalog",
+    "url": "https://www.aptdot.com/datasets/ecommerce-product-catalog/",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "currency": "USD"
+  },
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "Active Noise Cancelling Wireless Headphones",
+      "description": "Over-ear wireless headphones with active noise cancelling, 30-hour battery life and a fold-flat travel case.",
+      "category": "Electronics & Accessories",
+      "price": 199.99,
+      "currency": "USD",
+      "available": true,
+      "stock": 75,
+      "imageUrl": "./images/headphones.jpg",
+      "imageIsIllustrative": true,
+      "imageSource": {
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Headphones_on_white_background.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Headphones_on_white_background.jpg",
+        "license": "CC0-1.0",
+        "creator": "Sprinno"
+      },
+      "datasetProductId": "prod_001"
+    },
+    {
+      "id": "prod_002",
+      "name": "8-in-1 USB-C Multiport Docking Adapter",
+      "description": "Aluminium USB-C hub with HDMI, Ethernet, SD and microSD readers, two USB-A ports and 100 W pass-through charging.",
+      "category": "Electronics & Accessories",
+      "price": 59.95,
+      "currency": "USD",
+      "available": true,
+      "stock": 34,
+      "imageUrl": "./images/usb-hub.jpg",
+      "imageIsIllustrative": true,
+      "imageSource": {
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:USB_hub_Gembird.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/USB_hub_Gembird.jpg",
+        "license": "CC0-1.0",
+        "creator": "A. Kabanov (WildBoar)"
+      },
+      "datasetProductId": "prod_002"
+    },
+    {
+      "id": "prod_021",
+      "name": "Borosilicate Glass Pour-Over Coffee Dripper",
+      "description": "Heat-resistant borosilicate glass dripper with a spiral-ribbed cone for an even extraction.",
+      "category": "Home & Kitchen",
+      "price": 34.5,
+      "currency": "USD",
+      "available": true,
+      "stock": 85,
+      "imageUrl": "./images/pour-over-coffee.jpg",
+      "imageIsIllustrative": true,
+      "imageSource": {
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Manual_drip_(pour-over)_coffee.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Manual_drip_%28pour-over%29_coffee.jpg",
+        "license": "CC0-1.0",
+        "creator": "Kim Sanso"
+      },
+      "datasetProductId": "prod_021"
+    },
+    {
+      "id": "prod_031",
+      "name": "High-Density Dual-Texture Non-Slip Yoga Mat",
+      "description": "6 mm high-density mat with a textured grip side and a smooth side, plus a carry strap.",
+      "category": "Health & Fitness",
+      "price": 48,
+      "currency": "USD",
+      "available": false,
+      "stock": 0,
+      "imageUrl": "./images/yoga-mats.png",
+      "imageIsIllustrative": true,
+      "imageSource": {
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Yoga_mats.png",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Yoga_mats.png",
+        "license": "CC0-1.0",
+        "creator": "Sha89sha"
+      },
+      "datasetProductId": "prod_031"
+    }
+  ]
+}
