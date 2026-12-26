@@ -23,6 +23,6 @@ El catálogo inicial de ejemplo está en `services/catalog/data/products.json`: 
 - Catálogo, carrito para visitantes y clientes, y creación de pedidos sin pago.
 - Las cuentas son opcionales; comprar no requiere iniciar sesión.
 - Los pagos y el panel administrativo quedan para una etapa posterior.
-- Motores planeados: MongoDB para catálogo, Redis para carrito y SQL Server para autenticación y pedidos, con bases separadas por servicio.
+- Motores planeados: SQL Server para catálogo, autenticación y pedidos, con bases y credenciales separadas por servicio. Redis se usará para el carrito.
 
 Consulta [docs/architecture/c4.md](docs/architecture/c4.md) para el alcance y el diagrama C4 en borrador.

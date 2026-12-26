@@ -29,6 +29,7 @@ When asked to save or maintain the project backlog, use `docs/product/backlog.md
 
 - Stable ID using a module prefix, such as `AUTH-001` or `CART-001`.
 - Draft/accepted status, story statement, acceptance criteria, and any material dependency or open question.
+- An `Out of scope` section for each story, listing excluded behavior and pointing to other stories when they own it. Keep exclusions consistent with the agreed MVP and mark undecided scope for review.
 - Preserve accepted decisions when editing; propose changes for user review rather than silently rewriting their intent.
 
 ## Implementing a selected story

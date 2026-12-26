@@ -19,6 +19,11 @@ As a shopper, I want to browse the available product catalog so that I can find 
 - Given a product is out of stock, then it remains in the catalog and is labeled `Unavailable`.
 - Given the catalog contains no products, when I open it, then I see a message that there are no products.
 
+**Out of scope**
+
+- Search, filtering, sorting, and pagination in the initial catalog.
+- Managing or importing products through an admin interface.
+
 **Open:** None for this story.
 
 #### CAT-002 — View a product
@@ -33,6 +38,11 @@ As a shopper, I want to view a product's information so that I can decide whethe
 - Given a product is unavailable, then I can still view its details and its `Add to Cart` control is disabled.
 - Given a product cannot be found, when I open its detail view, then I see a clear not-found state.
 - The not-found state includes a link back to the catalog.
+
+**Out of scope**
+
+- Adding products to the cart, covered by CART-001.
+- Editing product information or managing stock from the detail view.
 
 **Open:** None for this story.
 
@@ -54,6 +64,11 @@ As a guest shopper, I want to add a product to my cart so that I can collect ite
 - Given there has been no cart change for seven days, then the guest cart expires.
 - Given I sign in while a guest cart and an account cart both exist, then their items are merged and quantities for matching products are combined.
 
+**Out of scope**
+
+- Reviewing, changing, or removing cart items, covered by CART-002.
+- Submitting an order, covered by ORD-001.
+
 **Open:** None for this story. Redis durability remains an architecture decision.
 
 #### CART-002 — Review and change my cart
@@ -70,6 +85,11 @@ As a shopper, I want to review, update, and remove cart items so that my order c
 - When a product's catalog price changes after I add it, the cart shows the current price and notifies me about the change.
 - Given a product in my cart becomes unavailable, the cart marks it unavailable and I cannot proceed to checkout until I remove it.
 - Given I remove the last item, then I see an empty-cart message and a link back to the catalog.
+
+**Out of scope**
+
+- Placing an order or reserving stock, covered by ORD-001.
+- Storing final order price snapshots, covered by ORD-001.
 
 **Open:** None for this story. Order price snapshots are covered by ORD-001.
 
@@ -92,6 +112,11 @@ As a guest shopper, I want to submit my cart as an order without paying online s
 - Given only one unit remains and two shoppers try to order it at the same time, then only one shopper can place an order containing that unit; the other is told it is unavailable.
 - Given Catalog has reserved stock but the order cannot be saved in SQL Server, then the reservation is released, my cart remains available, and I can retry.
 
+**Out of scope**
+
+- Online payment and shipping integrations.
+- The confirmation screen, covered by ORD-002.
+
 **Open:** None for this story.
 
 #### ORD-002 — Receive an order confirmation
@@ -104,6 +129,11 @@ As a shopper, I want confirmation after my order is accepted so that I know it w
 
 - Given an order is created successfully, then I see an on-screen confirmation with an order reference, the ordered items and quantities, the total, and the delivery address.
 - Given order creation fails, then I see a clear error, no success confirmation, and my cart remains available so I can retry.
+
+**Out of scope**
+
+- Email confirmation and customer order history.
+- Creating an order, covered by ORD-001.
 
 **Open:** None for this story. Email confirmation is outside the current MVP scope.
 
@@ -122,6 +152,11 @@ As a customer, I want to create an optional account so that I can shop while sig
 - After successful registration, the customer is signed in automatically.
 - Account creation is optional; browsing, cart use, and guest checkout remain available without an account.
 
+**Out of scope**
+
+- Email verification and password recovery.
+- Signing in to an existing account, covered by AUTH-002.
+
 **Open:** Registration validation rules.
 
 #### AUTH-002 — Sign in to an optional account
@@ -139,11 +174,16 @@ As a registered customer, I want to sign in so that I can use the account featur
 - If the customer has a guest cart, signing in merges it into the account cart as defined in CART-001.
 - Signing in is never required to browse or place a guest order.
 
+**Out of scope**
+
+- Registering a new account, covered by AUTH-001.
+- Password recovery and customer order history.
+
 **Open:** Session implementation.
 
 ## Cross-module decisions to refine
 
-- Catalog import mechanism and update behavior. The initial four-product CC0 seed and its current fields are documented in `services/catalog/data/products.json`.
+- Catalog uses its own SQL Server database to practice transactions and isolation levels. The reservation isolation level and recovery behavior remain to be decided. Catalog import mechanism and update behavior. The initial four-product CC0 seed and its current fields are documented in `services/catalog/data/products.json`.
 - Redis durability for guest-cart data.
 - Registration validation and session implementation.
 - API contract and how the frontend communicates with the services.
