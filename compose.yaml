@@ -1,0 +1,13 @@
+services:
+  catalog-db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: ${CATALOG_SQL_SA_PASSWORD:?Set CATALOG_SQL_SA_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:1433:1433"
+    volumes:
+      - catalog-sql-data:/var/opt/mssql
+
+volumes:
+  catalog-sql-data:
